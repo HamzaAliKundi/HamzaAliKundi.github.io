@@ -4,8 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Hamza Ali Kundi | Apps</title>
-<meta name="description" content="Hamza Ali Kundi makes playful, kid-friendly Android apps, including Math Flash Quiz on Google Play." />
-<link rel="icon" type="image/png" href="assets/math-flash-quiz.png" />
+<meta name="description" content="Hamza Ali Kundi makes simple, helpful Android apps: Math Flash Quiz for kids and Eyecue, a teleprompter for video creators." />
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -67,7 +67,7 @@
   .tiles { display: grid; grid-template-columns: repeat(2, 30px); gap: 6px; transform: rotate(8deg); }
   .tiles span {
     width: 30px; height: 30px; border: 2.5px solid var(--ink); border-radius: 9px;
-    display: grid; place-items: center; font-family: "Fredoka", sans-serif; font-size: 18px; color: #1B1440;
+    display: grid; place-items: center; font-family: "Fredoka", sans-serif; font-size: 16px; color: #1B1440;
     animation: hop 2.4s ease-in-out infinite;
   }
   .tiles span:nth-child(1) { background: var(--cyan); }
@@ -106,6 +106,9 @@
   .btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--shadow); }
   .btn:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--shadow); }
   .link { font-weight: 800; }
+  .nowrap { white-space: nowrap; }
+  .soon-btn { background: var(--card); color: var(--muted); box-shadow: none; border-style: dashed; cursor: default; }
+  .soon-btn:hover, .soon-btn:active { transform: none; box-shadow: none; }
 
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
   .card { padding: 20px 22px; }
@@ -128,10 +131,10 @@
   <header>
     <div class="wrap">
       <div class="hello">
-        <div class="tiles" aria-hidden="true"><span>+</span><span>−</span><span>×</span><span>÷</span></div>
+        <div class="tiles" aria-hidden="true"><span>H</span><span>A</span><span>K</span><span>✦</span></div>
         <h1>Hi, I'm <span class="hl">Hamza</span>.</h1>
       </div>
-      <p class="tagline">I make playful, kid-friendly Android apps that turn practice into a game.</p>
+      <p class="tagline">I make simple, helpful Android apps: playful learning games for kids and smart tools for creators.</p>
     </div>
   </header>
 
@@ -157,6 +160,25 @@
             </div>
           </div>
         </article>
+
+        <article class="sticker app" style="margin-top: 22px">
+          <img src="assets/eyecue.png" alt="Eyecue app icon" width="140" height="140" style="background:#0B0B0F" />
+          <div>
+            <h3>Eyecue</h3>
+            <p>A teleprompter right under your camera. Read your script while you record, let it scroll with your voice, or just speak and it becomes your script. Nail the take, eyes on the lens.</p>
+            <div class="chips">
+              <span class="chip">For video creators</span>
+              <span class="chip">Scrolls with your voice</span>
+              <span class="chip">Speak your script</span>
+              <span class="chip">No sign-up</span>
+            </div>
+            <div class="actions">
+              <span class="btn soon-btn" aria-disabled="true">Coming soon to Google Play</span>
+              <a class="link" href="https://hamzaalikundi.github.io/legal-pages/eyecue/">Privacy policy</a>
+              <a class="link" href="https://hamzaalikundi.github.io/legal-pages/eyecue/terms/">Terms</a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -164,11 +186,11 @@
       <div class="wrap grid">
         <div class="sticker card soon">
           <h3><span class="dot" style="background: var(--yellow)"></span>More apps coming</h3>
-          <p>New learning games are on the way. Check back soon!</p>
+          <p>New apps are on the way. Check back soon!</p>
         </div>
         <div class="sticker card">
-          <h3><span class="dot" style="background: var(--green)"></span>Made for families</h3>
-          <p>Simple, safe and kid-first: no accounts, and only family-friendly ads.</p>
+          <h3><span class="dot" style="background: var(--green)"></span>Private by design</h3>
+          <p>No accounts. Your scores, scripts and videos stay on your phone.</p>
         </div>
         <div class="sticker card">
           <h3><span class="dot" style="background: var(--cyan)"></span>Say hello</h3>
@@ -182,9 +204,13 @@
     <div class="wrap">
       <span>© 2026 Hamza Ali Kundi</span>
       <span>
-        <a href="https://hamzaalikundi.github.io/legal-pages/math-flash-quiz/">Privacy Policy</a>
-        &nbsp;·&nbsp;
-        <a href="https://hamzaalikundi.github.io/legal-pages/math-flash-quiz/terms/">Terms of Service</a>
+        <span class="nowrap">Math Flash Quiz:
+        <a href="https://hamzaalikundi.github.io/legal-pages/math-flash-quiz/">Privacy</a> ·
+        <a href="https://hamzaalikundi.github.io/legal-pages/math-flash-quiz/terms/">Terms</a></span>
+        &nbsp;&nbsp;
+        <span class="nowrap">Eyecue:
+        <a href="https://hamzaalikundi.github.io/legal-pages/eyecue/">Privacy</a> ·
+        <a href="https://hamzaalikundi.github.io/legal-pages/eyecue/terms/">Terms</a></span>
       </span>
     </div>
   </footer>
