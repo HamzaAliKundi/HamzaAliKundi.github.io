@@ -1,0 +1,20 @@
+# Hamza Ali Dev Apps
+
+> Small, focused Android and iOS apps by Hamza Ali Dev, an independent developer. No accounts, no clutter: scores, scripts and videos stay on the user's phone.
+
+## Apps
+
+- [Math Flash Quiz](https://hamzaalikundi.github.io/math-flash-quiz/) ([Google Play](https://play.google.com/store/apps/details?id=com.hamzaali.mathflashquiz)): Quick-fire arithmetic practice for kids aged 6 to 12. Times tables 2 to 12, counting to 100, and addition, subtraction, multiplication and division quizzes in 3 levels, with streaks, 50 gifts to unlock and Digi, a friendly math buddy. Live on Google Play. Free to download with family-friendly ads; an optional purchase removes the ads. No sign-up.
+- [Eyecue: Teleprompter & Camera](https://hamzaalikundi.github.io/eyecue/): A teleprompter that sits right under the phone's camera, so creators keep their eyes on the lens. The script scrolls with the speaker's voice, or the user can speak and it becomes the script. Subscription with a 3-day free trial ($5.99 a month, $29.99 a year, or $69.99 lifetime). No ads, no sign-up. Coming soon to Google Play and the App Store.
+
+## Policies
+
+- [Math Flash Quiz privacy policy](https://hamzaalikundi.github.io/legal-pages/math-flash-quiz/)
+- [Math Flash Quiz terms](https://hamzaalikundi.github.io/legal-pages/math-flash-quiz/terms/)
+- [Eyecue privacy policy](https://hamzaalikundi.github.io/legal-pages/eyecue/)
+- [Eyecue terms](https://hamzaalikundi.github.io/legal-pages/eyecue/terms/)
+
+## Contact
+
+- Email: hamza.alee83@gmail.com
+- Website: https://hamzaalikundi.github.io/

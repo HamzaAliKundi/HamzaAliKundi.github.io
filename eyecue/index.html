@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Eyecue: Teleprompter App That Scrolls With Your Voice</title>
+<meta name="description" content="Eyecue is a teleprompter app that sits under your camera and scrolls with your voice. Speak to write scripts, record up to 4K, no watermark, no limits." />
+<meta name="author" content="Hamza Ali Dev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://hamzaalikundi.github.io/eyecue/" />
+<meta name="theme-color" content="#F3F0E8" />
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Hamza Ali Dev Apps" />
+<meta property="og:title" content="Eyecue: the teleprompter that scrolls with your voice" />
+<meta property="og:description" content="Read your script right under the camera. It scrolls as you speak, waits when you pause and never jumps ahead." />
+<meta property="og:url" content="https://hamzaalikundi.github.io/eyecue/" />
+<meta property="og:image" content="https://hamzaalikundi.github.io/assets/eyecue/voice-scroll.jpg" />
+<meta property="og:image:alt" content="Eyecue teleprompter scrolling with the speaker's voice" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Eyecue: the teleprompter that scrolls with your voice" />
+<meta name="twitter:description" content="Read your script right under the camera. It scrolls as you speak." />
+<meta name="twitter:image" content="https://hamzaalikundi.github.io/assets/eyecue/voice-scroll.jpg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/app-page.css" />
+<style>
+  .stage-eyecue { background: #1A1A1F; }
+  .stage-eyecue .label { color: #A9A6B4; }
+  .stage-eyecue .phone { background: #000; box-shadow: 0 0 0 1px #34333B, 0 30px 60px -24px rgba(0, 0, 0, 0.6); }
+  .app-icon { background: #0B0B0F; }
+  .gallery img { background: #0B0B0F; border-color: #2A2930; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://hamzaalikundi.github.io/eyecue/#app",
+      "name": "Eyecue: Teleprompter & Camera",
+      "operatingSystem": "Android",
+      "applicationCategory": "MultimediaApplication",
+      "url": "https://hamzaalikundi.github.io/eyecue/",
+      "description": "A teleprompter that sits right under your camera. The script scrolls with your voice, waits when you pause and never jumps ahead. Speak to write scripts, record up to 4K with no watermark and no character limits.",
+      "image": "https://hamzaalikundi.github.io/assets/eyecue.png",
+      "screenshot": [
+        "https://hamzaalikundi.github.io/assets/eyecue/voice-scroll.jpg",
+        "https://hamzaalikundi.github.io/assets/eyecue/read-while-recording.jpg",
+        "https://hamzaalikundi.github.io/assets/eyecue/speak-to-write.jpg"
+      ],
+      "author": { "@type": "Person", "name": "Hamza Ali Dev", "url": "https://hamzaalikundi.github.io/" },
+      "offers": {
+        "@type": "Offer",
+        "price": "5.99",
+        "priceCurrency": "USD",
+        "description": "Subscription with a 3-day free trial: $5.99 a month, $29.99 a year, or $69.99 once for lifetime access. No ads.",
+        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "5.99", "priceCurrency": "USD", "billingDuration": "P1M" }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Apps", "item": "https://hamzaalikundi.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Eyecue", "item": "https://hamzaalikundi.github.io/eyecue/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How does Eyecue's voice scroll work?", "acceptedAnswer": { "@type": "Answer", "text": "Eyecue listens with your phone's speech recognition and moves the script as you read it out. It waits when you pause and never jumps ahead of you. If you lose your place, tap a line to continue from there." } },
+        { "@type": "Question", "name": "Which languages does voice scroll support?", "acceptedAnswer": { "@type": "Answer", "text": "English (US and UK), Spanish, Hindi, Arabic, Urdu, French, Portuguese and German. Arabic and Urdu scripts are shown right to left." } },
+        { "@type": "Question", "name": "Does Eyecue need the internet?", "acceptedAnswer": { "@type": "Answer", "text": "Recording and auto scroll work without the internet. Voice scroll uses your phone's speech recognition: offline when that language is installed on the phone (often English), and online for other languages such as Urdu." } },
+        { "@type": "Question", "name": "How much does Eyecue cost?", "acceptedAnswer": { "@type": "Answer", "text": "Eyecue starts with a 3-day free trial and reminds you before it ends. After that it is $5.99 a month, $29.99 a year, or $69.99 once for lifetime access. Prices can differ by country. There are no ads." } },
+        { "@type": "Question", "name": "Are there limits or a watermark?", "acceptedAnswer": { "@type": "Answer", "text": "No. There is no character limit on scripts and no watermark on your videos. You can record in portrait or landscape at up to 4K, depending on your phone." } },
+        { "@type": "Question", "name": "Where are my scripts and videos stored?", "acceptedAnswer": { "@type": "Answer", "text": "On your phone. Scripts stay in the app, and takes you save go to your gallery in an Eyecue album. Nothing is uploaded, and there is no account." } },
+        { "@type": "Question", "name": "Can I use Eyecue with a teleprompter glass rig?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Turn on Mirror text so the script reads correctly in a beam-splitter glass, or use Prompter-only mode to show the script without recording." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Hamza Ali Dev, Apps: homepage">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#16150F"/><rect x="8" y="8" width="4.5" height="16" rx="2.25" fill="#F3F0E8"/><rect x="19.5" y="8" width="4.5" height="16" rx="2.25" fill="#F3F0E8"/><circle cx="16" cy="16" r="3" fill="#7B6CF6"/></svg>
+      <span class="brand-text"><span class="brand-name">Hamza Ali Dev</span><span class="brand-sub">Apps</span></span>
+    </a>
+    <nav aria-label="Main">
+      <a class="nav-extra" href="/math-flash-quiz/">Math Flash Quiz</a>
+      <a class="nav-extra" href="/eyecue/" aria-current="page">Eyecue</a>
+      <a class="pill-link" href="/#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap crumbs label"><a href="/">Apps</a><span aria-hidden="true">/</span><span>Eyecue</span></div>
+
+  <section class="wrap hero">
+    <div class="hero-info">
+      <div class="app-id">
+        <img class="app-icon" src="/assets/eyecue-144.png" alt="" width="72" height="72" />
+        <div>
+          <div class="label" style="text-transform:none;letter-spacing:0.06em">CREATOR TOOLS · TELEPROMPTER</div>
+          <div class="status">
+            <span class="soon"><i></i>Coming soon to Google Play &amp; App Store</span>
+          </div>
+        </div>
+      </div>
+      <h1 class="serif">The teleprompter that scrolls with <em>your voice</em>.</h1>
+      <p class="lead">Eyecue puts your script right under the camera, so your eyes stay on the lens. It follows you as you speak, waits when you pause and never jumps ahead. Or just talk, and it writes the script for you.</p>
+      <dl class="facts">
+        <div><dt>Scrolling</dt><dd>Voice-paced</dd></div>
+        <div><dt>Camera</dt><dd>Up to 4K</dd></div>
+        <div><dt>Watermark</dt><dd>None</dd></div>
+        <div><dt>Free trial</dt><dd>3 days</dd></div>
+      </dl>
+      <div class="actions">
+        <a class="notify" href="mailto:hamza.alee83@gmail.com?subject=Notify%20me%20when%20Eyecue%20launches">Notify me at launch <span aria-hidden="true">→</span></a>
+        <div class="legal">
+          <a href="/legal-pages/eyecue/">Privacy policy</a>
+          <a href="/legal-pages/eyecue/terms/">Terms</a>
+        </div>
+      </div>
+    </div>
+    <div class="stage stage-eyecue">
+      <div class="label">Screens</div>
+      <div class="phone">
+        <img src="/assets/eyecue/voice-scroll.jpg" alt="Eyecue scrolling a script as the speaker reads it" width="540" height="960" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="label section-head"><span>Features</span><span>Made for one-take videos</span></div>
+      <div class="section-intro">
+        <h2 id="features-title" class="serif">Eyes on the lens. <em>Nail the take.</em></h2>
+        <p>For YouTubers, TikTok and Instagram creators, teachers, marketers and anyone who records talking videos and wants fewer retakes.</p>
+      </div>
+      <div class="features">
+        <div class="feature"><div class="num">01</div><h3>Voice scroll that never jumps ahead</h3><p>The script moves as you read it out, waits when you pause or ad-lib, and you can tap a line if you lose your place.</p></div>
+        <div class="feature"><div class="num">02</div><h3>Speak it, and it becomes your script</h3><p>Talk through your idea and Eyecue types it out. Or type, paste or import a text file. No character limits.</p></div>
+        <div class="feature"><div class="num">03</div><h3>Script right under the camera</h3><p>The reading panel sits by the lens, so viewers see you looking at them, not your eyes drifting down to notes.</p></div>
+        <div class="feature"><div class="num">04</div><h3>Full camera quality</h3><p>Record in portrait or landscape with the front or back camera at up to 4K, with a countdown and no watermark.</p></div>
+        <div class="feature"><div class="num">05</div><h3>Every take, kept with its script</h3><p>Saved takes go to your gallery and show under their script, so you can play and share them from the app.</p></div>
+        <div class="feature"><div class="num">06</div><h3>Private, no account</h3><p>Scripts and videos stay on your phone. Mirror text for glass rigs, folders, and a 30-day Recently deleted.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="screens-title">
+    <div class="wrap">
+      <div class="label section-head"><span id="screens-title">Screens</span><span>Scroll →</span></div>
+      <div class="gallery" tabindex="0" aria-label="Eyecue screenshots">
+        <figure><img src="/assets/eyecue/read-while-recording.jpg" alt="Script panel under the camera while recording" width="540" height="960" loading="lazy" /><figcaption>Read your script while you record</figcaption></figure>
+        <figure><img src="/assets/eyecue/voice-scroll.jpg" alt="Script scrolling with the speaker's voice" width="540" height="960" loading="lazy" /><figcaption>Scrolls with your voice</figcaption></figure>
+        <figure><img src="/assets/eyecue/speak-to-write.jpg" alt="Speak mode turning speech into a script" width="540" height="960" loading="lazy" /><figcaption>Speak it, it becomes your script</figcaption></figure>
+        <figure><img src="/assets/eyecue/4k-camera.jpg" alt="Camera settings: 4K at 30 frames per second" width="540" height="960" loading="lazy" /><figcaption>Full camera quality, up to 4K</figcaption></figure>
+        <figure><img src="/assets/eyecue/no-limits.jpg" alt="A long script with no character limit" width="540" height="960" loading="lazy" /><figcaption>No character limits</figcaption></figure>
+        <figure><img src="/assets/eyecue/free-trial.jpg" alt="Free trial timeline with a reminder before the trial ends" width="540" height="960" loading="lazy" /><figcaption>Try free, reminded before you pay</figcaption></figure>
+        <figure><img src="/assets/screens/eyecue-library.jpg" alt="Script library with read times and saved takes" width="720" height="1560" loading="lazy" /><figcaption>Your scripts and takes</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="label section-head"><span>FAQ</span><span>Before you record</span></div>
+      <div class="section-intro">
+        <h2 id="faq-title" class="serif">Questions creators ask.</h2>
+        <p>Anything else? Email <a href="mailto:hamza.alee83@gmail.com">hamza.alee83@gmail.com</a>.</p>
+      </div>
+      <div class="faq">
+        <details><summary>How does voice scroll work?</summary><div class="answer"><p>Eyecue listens with your phone's speech recognition and moves the script as you read it out. It waits when you pause and never jumps ahead of you. If you lose your place, tap a line to continue from there.</p></div></details>
+        <details><summary>Which languages does voice scroll support?</summary><div class="answer"><p>English (US and UK), Spanish, Hindi, Arabic, Urdu, French, Portuguese and German. Arabic and Urdu scripts are shown right to left.</p></div></details>
+        <details><summary>Does Eyecue need the internet?</summary><div class="answer"><p>Recording and auto scroll work without the internet. Voice scroll uses your phone's speech recognition: offline when that language is installed on the phone (often English), and online for other languages such as Urdu.</p></div></details>
+        <details><summary>How much does Eyecue cost?</summary><div class="answer"><p>Eyecue starts with a 3-day free trial and reminds you before it ends. After that it is $5.99 a month, $29.99 a year, or $69.99 once for lifetime access. Prices can differ by country. There are no ads.</p></div></details>
+        <details><summary>Are there limits or a watermark?</summary><div class="answer"><p>No. There is no character limit on scripts and no watermark on your videos. You can record in portrait or landscape at up to 4K, depending on your phone.</p></div></details>
+        <details><summary>Where are my scripts and videos stored?</summary><div class="answer"><p>On your phone. Scripts stay in the app, and takes you save go to your gallery in an Eyecue album. Nothing is uploaded, and there is no account.</p></div></details>
+        <details><summary>Can I use Eyecue with a teleprompter glass rig?</summary><div class="answer"><p>Yes. Turn on Mirror text so the script reads correctly in a beam-splitter glass, or use Prompter-only mode to show the script without recording.</p></div></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="cta-band" aria-label="Get Eyecue">
+  <div class="wrap">
+    <h2 class="serif">Record your next video in <em>one take</em>.</h2>
+    <div class="actions">
+      <a class="notify" href="mailto:hamza.alee83@gmail.com?subject=Notify%20me%20when%20Eyecue%20launches">Notify me at launch <span aria-hidden="true">→</span></a>
+      <a class="other" href="/math-flash-quiz/">Also by Hamza Ali Dev: Math Flash Quiz, math games for kids →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-col">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#16150F"/><rect x="8" y="8" width="4.5" height="16" rx="2.25" fill="#F3F0E8"/><rect x="19.5" y="8" width="4.5" height="16" rx="2.25" fill="#F3F0E8"/><circle cx="16" cy="16" r="3" fill="#7B6CF6"/></svg>
+      <span>© 2026 Hamza Ali Dev</span>
+    </div>
+    <div class="foot-col">
+      <a class="foot-title" href="/math-flash-quiz/">Math Flash Quiz</a>
+      <div class="foot-links"><a href="/legal-pages/math-flash-quiz/">Privacy</a><a href="/legal-pages/math-flash-quiz/terms/">Terms</a></div>
+    </div>
+    <div class="foot-col">
+      <a class="foot-title" href="/eyecue/">Eyecue</a>
+      <div class="foot-links"><a href="/legal-pages/eyecue/">Privacy</a><a href="/legal-pages/eyecue/terms/">Terms</a></div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

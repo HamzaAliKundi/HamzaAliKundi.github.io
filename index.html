@@ -3,10 +3,98 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Hamza Ali Kundi | Apps</title>
-<meta name="description" content="Hamza Ali Kundi designs and builds small, focused apps for Android and iOS: Math Flash Quiz for kids and Eyecue, a teleprompter for video creators." />
+<title>Hamza Ali Dev | Math Flash Quiz &amp; Eyecue Teleprompter Apps</title>
+<meta name="description" content="Apps by Hamza Ali Dev: Math Flash Quiz, a fun math game for kids 6 to 12, and Eyecue, a voice-scrolling teleprompter for video creators." />
+<meta name="author" content="Hamza Ali Dev" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://hamzaalikundi.github.io/" />
 <meta name="theme-color" content="#F3F0E8" />
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="Site summary for AI assistants" />
+
+<!-- Link previews (WhatsApp, Facebook, LinkedIn, X) -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Hamza Ali Dev Apps" />
+<meta property="og:title" content="Small apps that do one thing well | Hamza Ali Dev" />
+<meta property="og:description" content="Math Flash Quiz for kids and Eyecue, a teleprompter for video creators. Android and iOS apps with no accounts and no clutter." />
+<meta property="og:url" content="https://hamzaalikundi.github.io/" />
+<meta property="og:image" content="https://hamzaalikundi.github.io/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Hamza Ali Dev Apps: Math Flash Quiz and Eyecue on two phones" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Small apps that do one thing well | Hamza Ali Dev" />
+<meta name="twitter:description" content="Math Flash Quiz for kids and Eyecue, a teleprompter for video creators." />
+<meta name="twitter:image" content="https://hamzaalikundi.github.io/assets/og-image.png" />
+
+<!-- Structured data for search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://hamzaalikundi.github.io/#website",
+      "url": "https://hamzaalikundi.github.io/",
+      "name": "Hamza Ali Dev Apps",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://hamzaalikundi.github.io/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hamzaalikundi.github.io/#person",
+      "name": "Hamza Ali Dev",
+      "url": "https://hamzaalikundi.github.io/",
+      "jobTitle": "Independent app developer",
+      "email": "mailto:hamza.alee83@gmail.com",
+      "sameAs": ["https://github.com/HamzaAliKundi"]
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Math Flash Quiz",
+      "operatingSystem": "Android",
+      "applicationCategory": "EducationalApplication",
+      "description": "Quick-fire arithmetic practice for kids aged 6 to 12: addition, subtraction, multiplication and division against the clock, with streaks, 50 gifts to unlock and Digi, a friendly math buddy.",
+      "image": "https://hamzaalikundi.github.io/assets/math-flash-quiz.png",
+      "screenshot": "https://hamzaalikundi.github.io/assets/screens/mfq-home.jpg",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.hamzaali.mathflashquiz",
+      "url": "https://hamzaalikundi.github.io/math-flash-quiz/",
+      "author": { "@id": "https://hamzaalikundi.github.io/#person" },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Free to download with family-friendly ads. An optional purchase removes the ads."
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "Eyecue: Teleprompter & Camera",
+      "operatingSystem": "Android",
+      "applicationCategory": "MultimediaApplication",
+      "description": "A teleprompter that sits right under your camera. Read your script while you record, let it scroll with your voice, or speak and it becomes your script.",
+      "image": "https://hamzaalikundi.github.io/assets/eyecue.png",
+      "screenshot": "https://hamzaalikundi.github.io/assets/screens/eyecue-library.jpg",
+      "url": "https://hamzaalikundi.github.io/eyecue/",
+      "author": { "@id": "https://hamzaalikundi.github.io/#person" },
+      "offers": {
+        "@type": "Offer",
+        "price": "5.99",
+        "priceCurrency": "USD",
+        "description": "Subscription with a 3-day free trial: $5.99 a month, $29.99 a year, or $69.99 once for lifetime access. No ads.",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "5.99",
+          "priceCurrency": "USD",
+          "billingDuration": "P1M"
+        }
+      }
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -113,7 +201,9 @@
   .store-soon .big { color: var(--body); }
   .notify { display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; border-radius: 12px; border: 1px solid var(--ink); font-weight: 500; font-size: 15px; text-decoration: none; }
   .notify:hover { background: var(--ink); color: var(--paper); }
-  .legal { display: flex; gap: 18px; font-size: 14px; }
+  .legal { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; }
+  .title-link { text-decoration: none; }
+  .title-link:hover { text-decoration: underline; text-decoration-thickness: 1px; }
 
   .screens { border-radius: 24px; min-height: 520px; display: flex; align-items: center; justify-content: center; padding: 48px 24px 72px; position: relative; overflow: hidden; }
   .screens .label { position: absolute; top: 20px; left: 24px; font-size: 11px; letter-spacing: 0.06em; }
@@ -174,9 +264,9 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Hamza Ali Kundi, Apps: back to top">
+    <a class="brand" href="#top" aria-label="Hamza Ali Dev, Apps: back to top">
       <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#16150F"/><rect x="8" y="8" width="4.5" height="16" rx="2.25" fill="#F3F0E8"/><rect x="19.5" y="8" width="4.5" height="16" rx="2.25" fill="#F3F0E8"/><circle cx="16" cy="16" r="3" fill="#7B6CF6"/></svg>
-      <span class="brand-text"><span class="brand-name">Hamza Ali Kundi</span><span class="brand-sub">Apps</span></span>
+      <span class="brand-text"><span class="brand-name">Hamza Ali Dev</span><span class="brand-sub">Apps</span></span>
     </a>
     <nav aria-label="Main">
       <a class="nav-extra" href="#apps">Apps</a>
@@ -206,7 +296,7 @@
       <article class="app" aria-labelledby="mfq-title">
         <div class="app-info">
           <div class="app-id">
-            <img class="app-icon icon-mfq" src="assets/math-flash-quiz.png" alt="" width="72" height="72" />
+            <img class="app-icon icon-mfq" src="assets/math-flash-quiz-144.png" alt="" width="72" height="72" />
             <div>
               <div class="label" style="font-size:12px;letter-spacing:0.06em;text-transform:none">01 — EDUCATION</div>
               <div class="status">
@@ -215,7 +305,7 @@
               </div>
             </div>
           </div>
-          <h2 id="mfq-title" class="serif">Math Flash Quiz</h2>
+          <h2 id="mfq-title" class="serif"><a class="title-link" href="/math-flash-quiz/">Math Flash Quiz</a></h2>
           <p class="app-desc">Quick-fire arithmetic for kids. Add, subtract, multiply and divide against the clock, build streaks, and unlock surprise gifts, with Digi, a friendly math buddy, cheering them on.</p>
           <dl class="facts facts-4">
             <div><dt>Ages</dt><dd>6–12</dd></div>
@@ -233,6 +323,7 @@
               <span class="txt"><span class="small">Coming soon to</span><span class="big">App Store</span></span>
             </span>
             <div class="legal">
+              <a href="/math-flash-quiz/"><strong>Features &amp; FAQ</strong></a>
               <a href="https://hamzaalikundi.github.io/legal-pages/math-flash-quiz/">Privacy policy</a>
               <a href="https://hamzaalikundi.github.io/legal-pages/math-flash-quiz/terms/">Terms</a>
             </div>
@@ -241,8 +332,8 @@
         <div class="screens screens-mfq">
           <div class="label">Screens</div>
           <div class="phones">
-            <div class="phone phone-lg"><img src="assets/screens/mfq-home.jpg" alt="Math Flash Quiz home screen: pick a level and start the game" loading="lazy" /></div>
-            <div class="phone phone-sm"><img src="assets/screens/mfq-quiz.jpg" alt="A Math Flash Quiz question: 140 divided by 7, with four answers" loading="lazy" /></div>
+            <div class="phone phone-lg"><img width="608" height="1300" src="assets/screens/mfq-home.jpg" alt="Math Flash Quiz home screen: pick a level and start the game" loading="lazy" /></div>
+            <div class="phone phone-sm"><img width="608" height="1300" src="assets/screens/mfq-quiz.jpg" alt="A Math Flash Quiz question: 140 divided by 7, with four answers" loading="lazy" /></div>
           </div>
         </div>
       </article>
@@ -250,7 +341,7 @@
       <article class="app" aria-labelledby="eyecue-title">
         <div class="app-info">
           <div class="app-id">
-            <img class="app-icon icon-eyecue" src="assets/eyecue.png" alt="" width="72" height="72" style="background:#0B0B0F" />
+            <img class="app-icon icon-eyecue" src="assets/eyecue-144.png" alt="" width="72" height="72" style="background:#0B0B0F" />
             <div>
               <div class="label" style="font-size:12px;letter-spacing:0.06em;text-transform:none">02 — CREATOR TOOLS</div>
               <div class="status">
@@ -258,7 +349,7 @@
               </div>
             </div>
           </div>
-          <h2 id="eyecue-title" class="serif">Eyecue</h2>
+          <h2 id="eyecue-title" class="serif"><a class="title-link" href="/eyecue/">Eyecue</a></h2>
           <p class="app-desc">A teleprompter that sits right under your camera. Read your script while you record and let it scroll with your voice, or just talk, and it becomes your script. Nail the take with your eyes on the lens.</p>
           <dl class="facts facts-3">
             <div><dt>Scrolling</dt><dd>Voice-paced</dd></div>
@@ -272,6 +363,7 @@
               <span class="txt"><span class="small">Coming soon to</span><span class="big">App Store</span></span>
             </span>
             <div class="legal">
+              <a href="/eyecue/"><strong>Features &amp; FAQ</strong></a>
               <a href="https://hamzaalikundi.github.io/legal-pages/eyecue/">Privacy policy</a>
               <a href="https://hamzaalikundi.github.io/legal-pages/eyecue/terms/">Terms</a>
             </div>
@@ -280,8 +372,8 @@
         <div class="screens screens-eyecue">
           <div class="label">Screens</div>
           <div class="phones">
-            <div class="phone phone-lg"><img src="assets/screens/eyecue-library.jpg" alt="Eyecue script library with read times and saved takes" loading="lazy" /></div>
-            <div class="phone phone-sm"><img src="assets/screens/eyecue-editor.jpg" alt="Eyecue script editor with the Record button" loading="lazy" /></div>
+            <div class="phone phone-lg"><img width="720" height="1560" src="assets/screens/eyecue-library.jpg" alt="Eyecue script library with read times and saved takes" loading="lazy" /></div>
+            <div class="phone phone-sm"><img width="720" height="1560" src="assets/screens/eyecue-editor.jpg" alt="Eyecue script editor with the Record button" loading="lazy" /></div>
           </div>
         </div>
       </article>
@@ -316,14 +408,14 @@
   <div class="wrap">
     <div class="foot-col">
       <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#16150F"/><rect x="8" y="8" width="4.5" height="16" rx="2.25" fill="#F3F0E8"/><rect x="19.5" y="8" width="4.5" height="16" rx="2.25" fill="#F3F0E8"/><circle cx="16" cy="16" r="3" fill="#7B6CF6"/></svg>
-      <span>© 2026 Hamza Ali Kundi</span>
+      <span>© 2026 Hamza Ali Dev</span>
     </div>
     <div class="foot-col">
-      <span class="foot-title">Math Flash Quiz</span>
+      <a class="foot-title" href="/math-flash-quiz/">Math Flash Quiz</a>
       <div class="foot-links"><a href="https://hamzaalikundi.github.io/legal-pages/math-flash-quiz/">Privacy</a><a href="https://hamzaalikundi.github.io/legal-pages/math-flash-quiz/terms/">Terms</a></div>
     </div>
     <div class="foot-col">
-      <span class="foot-title">Eyecue</span>
+      <a class="foot-title" href="/eyecue/">Eyecue</a>
       <div class="foot-links"><a href="https://hamzaalikundi.github.io/legal-pages/eyecue/">Privacy</a><a href="https://hamzaalikundi.github.io/legal-pages/eyecue/terms/">Terms</a></div>
     </div>
   </div>
